@@ -1,0 +1,49 @@
+# macOS
+.DS_Store
+
+# Android Studio / IntelliJ
+*.iml
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+.idea/deploymentTargetDropDown.xml
+.idea/inspectionProfiles/
+
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+
+# Local machine config and secrets
+local.properties
+*.properties.local
+.env
+.env.*
+!.env.example
+
+# Android generated files
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing credentials
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Native crash reports
+hs_err_pid*
